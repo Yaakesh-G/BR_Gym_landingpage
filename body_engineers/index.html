@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Body Engineers FitClub – Saravanampatti's premium fitness destination. Modern equipment, expert trainers, hygienic facility." />
+  <title>Body Engineers FitClub | Saravanampatti, Coimbatore</title>
+
+  <!-- Google Fonts: Bebas Neue (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent:   '#FF5A00', /* electric orange */
+            accentDk: '#CC4700',
+            dark:     '#0D0D0D',
+            card:     '#1A1A1A',
+            muted:    '#2A2A2A',
+          },
+          fontFamily: {
+            heading: ['"Bebas Neue"', 'cursive'],
+            body:    ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-dark text-white font-body">
+
+<!-- =============================================
+     NAVBAR
+     ============================================= -->
+<header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+  <nav class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="#hero" class="flex flex-col leading-none">
+      <span class="font-heading text-2xl tracking-wider text-white">BODY ENGINEERS</span>
+      <span class="text-xs font-semibold tracking-[0.25em] text-accent uppercase">FitClub</span>
+    </a>
+
+    <!-- Desktop Nav Links -->
+    <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <li><a href="#about"        class="nav-link">Why Us</a></li>
+      <li><a href="#trainers"     class="nav-link">Trainers</a></li>
+      <li><a href="#programs"     class="nav-link">Programs</a></li>
+      <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+      <li><a href="#gallery"      class="nav-link">Gallery</a></li>
+      <li><a href="#location"     class="nav-link">Location</a></li>
+    </ul>
+
+    <!-- CTA + Hamburger -->
+    <div class="flex items-center gap-4">
+      <a href="#contact" class="hidden md:inline-flex btn-primary text-sm">Book Free Trial</a>
+      <!-- Hamburger (mobile) -->
+      <button id="hamburger" aria-label="Open menu" class="md:hidden flex flex-col gap-1.5 p-1">
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="mobile-menu md:hidden">
+    <ul class="flex flex-col gap-6 text-lg font-semibold p-8 pt-6">
+      <li><a href="#about"        class="mobile-link">Why Us</a></li>
+      <li><a href="#trainers"     class="mobile-link">Trainers</a></li>
+      <li><a href="#programs"     class="mobile-link">Programs</a></li>
+      <li><a href="#testimonials" class="mobile-link">Reviews</a></li>
+      <li><a href="#gallery"      class="mobile-link">Gallery</a></li>
+      <li><a href="#location"     class="mobile-link">Location</a></li>
+      <li><a href="#contact"      class="btn-primary text-center">Book Free Trial</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<!-- =============================================
+     SECTION 1: HERO
+     ============================================= -->
+<section id="hero" class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden">
+
+  <!-- Parallax Background -->
+  <div id="hero-bg" class="hero-bg"></div>
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-dark"></div>
+
+  <!-- Marquee strip (top) -->
+  <div class="marquee-strip absolute top-[72px] left-0 right-0 overflow-hidden">
+    <div class="marquee-inner whitespace-nowrap text-xs font-semibold tracking-widest text-accent/80 uppercase">
+      <!-- [EDIT: add/remove hashtags below] -->
+      &nbsp;#BeABodyEngineer &nbsp;•&nbsp; #StrengthTraining &nbsp;•&nbsp; #FunctionalFitness &nbsp;•&nbsp; #CoimbatoreFit &nbsp;•&nbsp; #Saravanampatti &nbsp;•&nbsp; #PremiumGym &nbsp;•&nbsp; #TrainHard &nbsp;•&nbsp; #LiftHeavy &nbsp;•&nbsp; #FitLife &nbsp;•&nbsp; #BodyEngineers &nbsp;•&nbsp;
+      &nbsp;#BeABodyEngineer &nbsp;•&nbsp; #StrengthTraining &nbsp;•&nbsp; #FunctionalFitness &nbsp;•&nbsp; #CoimbatoreFit &nbsp;•&nbsp; #Saravanampatti &nbsp;•&nbsp; #PremiumGym &nbsp;•&nbsp; #TrainHard &nbsp;•&nbsp; #LiftHeavy &nbsp;•&nbsp; #FitLife &nbsp;•&nbsp; #BodyEngineers &nbsp;•&nbsp;
+    </div>
+  </div>
+
+  <!-- Hero Content -->
+  <div class="relative z-10 text-center px-5 max-w-5xl mx-auto">
+
+    <!-- Trust Badge -->
+    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 rounded-full px-4 py-1.5 mb-6 fade-up">
+      <span class="text-yellow-400 text-lg">★★★★★</span>
+      <span class="text-sm font-semibold">4.9 Rating</span>
+      <span class="text-white/50 text-xs">|</span>
+      <span class="text-sm text-white/80">119+ Google Reviews</span>
+    </div>
+
+    <!-- Headline -->
+    <h1 class="font-heading text-6xl sm:text-8xl md:text-9xl leading-none tracking-tight text-white fade-up delay-1">
+      BODY<br>
+      <span class="text-stroke-accent">ENGINEERS</span><br>
+      <span class="text-accent">FITCLUB</span>
+    </h1>
+
+    <!-- Tagline -->
+    <p class="mt-4 text-lg sm:text-xl font-semibold tracking-widest text-white/90 uppercase fade-up delay-2">
+      Saravanampatti's Premium Fitness Destination
+    </p>
+
+    <!-- Subtext -->
+    <p class="mt-3 text-white/60 text-sm sm:text-base max-w-xl mx-auto fade-up delay-3">
+      <!-- [EDIT: update subtext as needed] -->
+      A clean, hygienic, premium facility packed with modern equipment —
+      built for people serious about results.
+    </p>
+
+    <!-- CTAs -->
+    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center fade-up delay-4">
+      <a href="#contact" class="btn-primary text-base px-8 py-4">Book a Free Trial</a>
+      <a href="#programs" class="btn-outline text-base px-8 py-4">View Programs</a>
+    </div>
+
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/40 text-xs">
+    <span class="tracking-widest uppercase">Scroll</span>
+    <span class="scroll-arrow"></span>
+  </div>
+
+</section>
+
+
+<!-- =============================================
+     STATS BAR
+     ============================================= -->
+<div class="bg-accent py-6">
+  <div class="max-w-7xl mx-auto px-5 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+    <!-- [EDIT: update stat numbers/labels below] -->
+    <div class="stat-item">
+      <div class="font-heading text-4xl sm:text-5xl text-white" data-target="119" data-suffix="+">0</div>
+      <div class="text-white/80 text-sm font-medium mt-1">Happy Members</div>
+    </div>
+    <div class="stat-item">
+      <div class="font-heading text-4xl sm:text-5xl text-white flex items-center justify-center gap-1">
+        <span data-target="4" data-decimal="9" data-suffix="★">0</span>
+      </div>
+      <div class="text-white/80 text-sm font-medium mt-1">Google Rating</div>
+    </div>
+    <div class="stat-item">
+      <div class="font-heading text-4xl sm:text-5xl text-white" data-target="4" data-suffix="+">0</div>
+      <div class="text-white/80 text-sm font-medium mt-1">Expert Trainers</div>
+    </div>
+    <div class="stat-item">
+      <div class="font-heading text-4xl sm:text-5xl text-white" data-target="6" data-suffix=" Programs">0</div>
+      <div class="text-white/80 text-sm font-medium mt-1">Fitness Programs</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- =============================================
+     SECTION 2: ABOUT / WHY US
+     ============================================= -->
+<section id="about" class="section-padding">
+  <div class="max-w-7xl mx-auto px-5">
+
+    <!-- Section Header -->
+    <div class="section-header fade-up">
+      <span class="section-tag">Why Choose Us</span>
+      <h2 class="section-title">Built For<br><span class="text-accent">Serious Athletes</span></h2>
+      <p class="section-sub max-w-xl mx-auto">
+        <!-- [EDIT: update description below] -->
+        We built Body Engineers FitClub to be the gym we always wanted — premium, clean, and results-focused.
+      </p>
+    </div>
+
+    <!-- Feature Cards Grid -->
+    <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Card 1 -->
+      <div class="feature-card fade-up delay-1">
+        <div class="feature-icon">
+          <!-- Sparkle / Clean icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg>
+        </div>
+        <h3 class="feature-title">Hygienic &amp; Well-Maintained</h3>
+        <!-- [EDIT: update card text below] -->
+        <p class="feature-text">Spotless floors, sanitized equipment daily, and fresh air circulation — cleanliness is our baseline, not an afterthought.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="feature-card fade-up delay-2">
+        <div class="feature-icon">
+          <!-- Dumbbell icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><path d="M6 5v14M18 5v14M2 9h4M18 9h4M2 15h4M18 15h4"/></svg>
+        </div>
+        <h3 class="feature-title">Modern Equipment</h3>
+        <p class="feature-text">State-of-the-art machines and free weights — everything you need to train smarter and push harder.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="feature-card fade-up delay-3">
+        <div class="feature-icon">
+          <!-- People / Friendly Staff icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><circle cx="9" cy="7" r="3"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="18" cy="8" r="2"/><path d="M21 21v-1.5a3.5 3.5 0 0 0-2-3.2"/></svg>
+        </div>
+        <h3 class="feature-title">Friendly &amp; Expert Staff</h3>
+        <p class="feature-text">Our certified trainers know their science. They correct your form, personalise your program, and actually care about your progress.</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="feature-card fade-up delay-1">
+        <div class="feature-icon">
+          <!-- Lightning / Energy icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h3 class="feature-title">Motivating Atmosphere</h3>
+        <p class="feature-text">The energy in the room is real. Every session feels like a challenge — in the best possible way.</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="feature-card fade-up delay-2">
+        <div class="feature-icon">
+          <!-- Car / Parking icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><circle cx="8" cy="14" r="1.5"/><circle cx="16" cy="14" r="1.5"/></svg>
+        </div>
+        <h3 class="feature-title">Ample Parking Space</h3>
+        <p class="feature-text">No circling the block before your workout. Dedicated, convenient parking so you can just focus on training.</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="feature-card fade-up delay-3">
+        <div class="feature-icon">
+          <!-- Clock / Hours icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 15.5"/></svg>
+        </div>
+        <h3 class="feature-title">Open 5:30 AM – 9:30 PM</h3>
+        <p class="feature-text">Early risers, lunch-break lifters, evening grinders — we're open long hours to fit your schedule, every single day.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
